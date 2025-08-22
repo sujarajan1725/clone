@@ -1,0 +1,244 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:'poppins', sans-serif;
+    box-sizing:border-box;
+}
+body{
+    background:#000;
+    color: #fff;
+}
+.header{
+    background-image: url("./zgeTuV.jpg");
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    height: 900px;
+    padding: 20px 40px;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+.logo{
+    width:150px;
+    cursor:pointer;
+}
+nav button{
+    border:0;
+    outline: 0;
+    background: red;
+    color: #fff;
+    padding: 7px 20px;
+    font-size:12px;
+    border-radius: 4px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+.language{
+    display:inline-flex;
+    align-items: center;
+    background: transparent;
+    border:1px soild #fff;
+    padding: 7px 10px;
+
+}
+.language-btn img{
+    width: 10px;
+    margin-left: 10px;
+    
+}
+.language btn{
+    display:inline-flex;
+    align-items: center;
+    background:transparent;
+    padding: 1px #fff;
+    padding: 7px 10px;
+}
+.language-btn img{
+    width: 10px;
+    margin-left: 10px;
+
+}
+.header-content{
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+    margin-top: 100;
+
+}
+.header-content h1{
+    font-size:60px;
+    line-height: 70px;
+    font-weight: 600;
+    max-width:650px;
+
+}
+.header-content h3{
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.Email-signup{
+    background: #fff;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    margin-top: 30px;
+    overflow: hidden;
+}
+
+.Email-signup input{
+    flex:1;
+    border: 0;
+    outline: 0;
+    margin-left: 20px;
+}
+
+.Email-signup button{
+    background: red;
+    border: 0;
+    outline: 0;
+    color:black;
+    font-size:16px;
+    cursor: pointer;
+    padding: 30px 60px;
+}
+.image img{
+    height: 100%;
+    left: 2%;
+    position: absolute;/* absolute for connection*/
+    transform: translate(-55%);
+    transition: left 2s ease;
+    bottom: 0;
+}
+
+
+.h2{
+    text-align: left;
+    background-color: rgba(16, 16, 17, 0.437);
+    color: white);
+    margin: 5px;
+    
+}
+.box{
+    display: inline-block;
+    justify-content: space-between;
+}
+.box img{
+    width: 200px;
+    margin-left: 10px;
+    height: 300px;
+}
+.box img:hover{
+    scale: 1.05;
+    border: 2px ridge rgba(232, 145, 113, 0.505);
+}
+.row{
+    display: flex;
+    margin: 5px;
+    justify-content: space-around;
+}
+
+
+
+/*------features------*/
+.features{
+    padding: 50px 12%;
+    font-size: 22px;
+
+}
+.row{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 50px 0;
+}
+.faq{
+    padding: 10px 12%;
+    text-align: center;
+    font-size: 
+}
+.faq h2{
+    font-weight: 500;
+    font-size: 40px;
+}
+.accordion{
+    margin: 60px auto;
+    width: 100%;
+    max-width:750px;
+}
+.accordion li{
+    list-style: none;
+    width: 100;
+    padding: 5px;
+}
+.accordion li{
+    display: flex;
+    align-items: center;
+    padding: 20px;font-size: 18px;
+    font-weight: 500;
+    background: #303030;
+    margin-bottom: 2px;
+    cursor: pointer;
+    position: relative;
+
+}
+label::after{
+    content: '+';
+    font-size: 34px;
+    position: absolute;
+    right: 20px;
+
+}
+input[type="radio"]{
+    display: none;
+}
+.accordion .content{
+    background: #303030;
+    text-align: left;
+    padding: 0 20px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s, padding 0.5s;
+}
+.accordion input[type="radio"]:checked + label + .content{
+    max-height: 600px;
+    padding: 30px 20px;
+}
+.faq.Email-signup{
+    max-width: 600px;
+    margin: 20px auto 60px;
+}
+.faq small{
+    font-size: 13px;
+}
+
+.footer{
+padding: 50px 15% 10px;
+border-top: 6px solid #333;
+color: #777;
+
+}
+.footer{
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+.footer{
+    flex-basis: 25;
+    flex-grow: 1;
+    margin-bottom: 20px;
+}
+.footer .col a{
+    display: block;
+    text-decoration: none;
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
